@@ -14,6 +14,7 @@ namespace OW_Hero_Randomiser.Data
             "Ana",
             "Baptiste",
             "Brigitte",
+            "Doctrine",
             "Illari",
             "Jetpack Cat",
             "Juno",

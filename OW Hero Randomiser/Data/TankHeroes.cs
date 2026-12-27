@@ -10,7 +10,7 @@ namespace OW_Hero_Randomiser.Data
     {
         private static readonly List<string> TanksList = new List<string>()
         {
-
+            "D.mon",
             "D.va",
             "Domina",
             "Doomfist",
